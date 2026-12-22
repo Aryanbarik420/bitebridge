@@ -1,0 +1,1 @@
+"""OrderItem model module."""

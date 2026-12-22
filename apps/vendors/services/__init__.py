@@ -1,0 +1,1 @@
+﻿"""Vendor business logic services."""

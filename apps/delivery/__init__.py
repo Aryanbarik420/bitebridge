@@ -1,0 +1,1 @@
+"""Delivery application package."""
